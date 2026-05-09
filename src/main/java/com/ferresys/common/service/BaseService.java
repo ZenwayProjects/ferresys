@@ -1,9 +1,11 @@
 package com.ferresys.common.service;
 
-import java.util.List;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
+
 import java.util.UUID;
 
-public interface BaseService<I,O> {
+public interface BaseService<I, O> {
 
     void create(final I request);
 
@@ -11,7 +13,7 @@ public interface BaseService<I,O> {
 
     O findById(final UUID id);
 
-    List<O> findAll();
+    Page<O> findAll(Pageable pageable);
 
     void delete(final UUID id);
 }

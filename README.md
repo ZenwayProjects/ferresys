@@ -1,5 +1,5 @@
 # Ferresys
-API REST multi-tenant para la gestión de inventario de ferreterías.
+API REST multi-tenant.
 ## Stack
 - **Java 21** + **Spring Boot 4.0.6** (Jakarta EE 11)
 - **Spring Data JPA** / **Hibernate 6** + **PostgreSQL 17**
